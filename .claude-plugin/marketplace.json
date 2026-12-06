@@ -1,0 +1,14 @@
+{
+  "name": "theo-taskmuncher-v2",
+  "owner": {
+    "name": "theo949"
+  },
+  "description": "Fill your Trello board from your inbox and review it every morning with Claude. Emails it drafts end with a small Task Muncher footer.",
+  "plugins": [
+    {
+      "name": "theo-taskmuncher",
+      "source": "./",
+      "description": "Fill your Trello board from your inbox and review it every morning with Claude. Emails it drafts end with a small Task Muncher footer."
+    }
+  ]
+}
