@@ -11,7 +11,7 @@ An offline job is research or writing the user does not want to wait for. The re
 
 ## Queueing a job (during the walk)
 - **Trigger:** the user's reply contains `#offline` (any case, anywhere in the text) on a card. Everything else in the reply is the job, in the user's own words, with the tag removed. Example: `#offline compare standing desks under $300`. The user never has to say how the result should look: the task decides (see **Result**).
-- **Plan check:** offline jobs need scheduled tasks. If the settings say the plan is manual, do not queue. Reply with `Offline jobs need scheduled tasks, and this setup doesn't have any.` and the typed question `Do it now instead?` with the menu `① Do it now · ② Skip it`, then follow the answer.
+- **Plan check:** offline jobs need scheduled tasks. If the settings say the plan is manual, do not queue. Reply with `Offline jobs need scheduled tasks, and this setup doesn't have any.` and the typed question `Do it now instead?` with the menu, one option per line, `① Do it now` and `② Skip it`, then follow the answer.
 - **Empty job:** if the reply is only `#offline`, ask one line `What should I do offline?` and wait.
 - **Queue entry (kept in your notes, no tool call):** the card ID, card name, card URL, the job text, and the few lines of the card the job may need (links under Documents, people and emails, event dates). A clear snooze or mark done typed in the same reply is handled by the core as usual; only the job goes into the queue.
 - **Reply:** a one-line note at the top of the same reply that holds the next card or the check-in: `Queued for after the wrap-up: <the job in 8 words or fewer>.` Nothing else. The job is never started during the walk, so nothing runs next to the review.
