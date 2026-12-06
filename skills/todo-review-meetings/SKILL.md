@@ -49,7 +49,7 @@ The `Events:` list is a working list, not a history: the dated Trello comments a
 ## Step 2a: Confirm meeting cleanup
 Only in Full mode, and only if the scan found stale future meetings (see **Meeting cleanup**) and the user is present. The card prep is already running (core Step 2b). Write ONE closing reply, typed (see **Choices**): the list of each affected card with its stale future meetings and why (deleted from calendar, before snooze date, or the user called it irrelevant), a blank line, the question line `Remove N stale meetings?`, a blank line, the menu line and the prompt line (`Type 1–2, or just tell me what you have in mind.`):
 
-`① Yes, remove them · ② Keep them for now`
+`① Yes, remove them` and `② Keep them for now`, one option per line
 
 - **1 Yes, remove them** removes the lines from card metadata and logs a comment on each card (say this in the list above the question, not in the menu).
 - **2 Keep them for now** changes nothing; they are asked about again next review.
