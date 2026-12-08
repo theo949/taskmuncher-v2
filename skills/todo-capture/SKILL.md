@@ -17,7 +17,7 @@ This is an explicit instruction to write to Trello, so no extra confirmation is 
 1. **Load settings and learnings.** Read `/areas/life-automation.md` (if missing, say "Type /todo setup first" and stop), then `/areas/life-automation-learnings.md` and follow it (for example rules about sensitive cards).
 
 2. **Find the card.** Work out who the text is from and what it is about, using the hints and the content.
-   - Find the Google Sheet titled "Life Automation Log" (by title) and check its **Card index** tab: match the person against `people_emails` and the topic against `title`. If the sheet or tab is missing or empty, skip this.
+   - Find the Google Sheet titled "Life Automation Log" (by title) and check its **Card index** tab: match the person against `people_emails` (normalize an email address first: lower case, and for gmail.com and googlemail.com addresses only, the dots and any `+tag` removed from the part before the @ (`Pat.Lee+shop@gmail.com` becomes `patlee@gmail.com`; at any other domain the dots stay, because `pat.lee@company.com` and `patlee@company.com` are different people)) and the topic against `title`. If the sheet or tab is missing or empty, skip this.
    - Also use trelloSearch on the person's name and the topic. Some sensitive cards can be missing from the Card index, so a Trello search is the fallback.
    - Look only at open cards: ignore `Done` and `Proposed`. Cards in the Snoozed lists are valid targets.
    - Read the best candidates fully (description, People, latest comments) before deciding.
