@@ -71,7 +71,7 @@ For a card without a deadline that is, for example:
 2. Snooze 30d (<Mon D>)
 3. Skip
 
-**The suggestion line** is always exactly `👉 **Reply `ok` to <label>**, or pick a number:`, with option 1's label as written by the label style below, its first letter in lower case unless it starts with a name. No reason, no "because", no wake-up clause and no `Recommended:` bullet: the suggestion line is the whole recommendation.
+**The suggestion line** is always exactly `👉 **Reply `ok` to <label>**, or pick a number:`, with option 1's label as written by the label style below, its first letter in lower case unless it starts with a name. The label always reads as an action Claude takes on `ok` (`ping Kalina again for Nov transactions`), never as the card's goal (`get Nov transactions from Kalina`); see Slot 1 in Step 3.2 of `todo-review-rules`. No reason, no "because", no wake-up clause and no `Recommended:` bullet: the suggestion line is the whole recommendation.
 
 **The numbered list** is a markdown ordered list (`1.`, `2.`, `3.`), one option per line, so it shows vertically. It holds every option except option 1, in order, with Skip always last. There is no prompt line under it: the suggestion line already says how to answer. The list is the last thing in the card's message.
 
