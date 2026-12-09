@@ -142,7 +142,7 @@ This step needs Google Sheets tools. If you have none when you reach it, stop he
 
 First search Drive for a sheet titled "Life Automation Log". If one exists, ask: "I found a log sheet from an earlier setup. Use it or start fresh?" Options: Use it / Start fresh. On Use it, reuse it. On Start fresh, create a new one and tell the user to delete the old one. If none exists, create a Google Sheet titled "Life Automation Log" with these tabs and header rows (row 1). Paid path: all nine tabs. Non-paid path: only `Card index`, `Card news`, `Proposals`, `Wake hits` and `Skipped`; the others (`Review prep`, `Brief`, `Timing`, `Card cache`, and `Debug`) are added later by the skills that use them, if they are missing.
 - `Card index`: card_id, title, list, people_emails, thread_ids_hex, last_updated, refreshed_date, events, link_domains
-- `Card news`: found_date, thread_id, last_msg_date, card_id, sender_domain, category, needs_action, notes
+- `Card news`: found_date, thread_id, last_msg_date, card_id, sender_domain, category, needs_action, notes, last_msg_id
 - `Proposals`: found_date, thread_id, card_id, sender_domain, category, suggested_list, status, outcome_date, outcome_list, notes
 - `Review prep`: item_type, item_id, list, deadline, new_thread_ids_hex, calendar_change, news, suggested_update, suggested_action, proposal_suggestion, merge_target_card_id, reason_codes, confidence, prepared_at, prepared_date, notes
 - `Brief`: line_no, kind, text, prepared_at, prepared_date
