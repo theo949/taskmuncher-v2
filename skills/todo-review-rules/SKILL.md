@@ -90,7 +90,7 @@ What this review learns about how the user likes things done is kept in Claude m
      2. ...
      ```
      then the options, one per line: with two, `① Save both`, `② Save 1 only`, `③ Save 2 only`, `④ Save neither`; with three, `① Save all`, `② Let me pick` (then ask `Which ones? Type the numbers, e.g. 1 3`), `③ Save none`; with one, `① Save it`, `② Skip`. Opening line for a single one: `All done for today 🎉 I picked up something along the way:`. A missed self-note is written as `"Propose notes like <the user's own words, at most 12 words>"`; when saved, queue `Discovery miss: self-sent note, <how it arrived>, skipped as no intent, user's words: "<the words>"` and set the row to `miss-confirmed`; when not saved, set it to `miss-declined`.
-  2. **The teach-me question (Full reviews only).** After the found learnings, or as the first message when there were none, ask:
+  2. **The teach-me question (every review, Quick and Full).** After the found learnings, or as the first message when there were none, ask:
      ```
      All done for today 🎉 One last thing:
      how can I help you better tomorrow?
@@ -99,7 +99,7 @@ What this review learns about how the user likes things done is kept in Claude m
      - **② You missed an email:** reply `Oops, my bad 🙈 Which one?` and on the next line `Paste the Gmail link, or just tell me the sender or subject.` Then load `todo-missed` with the Skill tool in **review mode** (see that skill) with what the user typed.
      - **③ Here's something to remember:** reply `I'm all ears 👂 What should I remember?`. Turn the answer into one clear rule in plain words (who or what, and what to do) and pick its prefix: `Gmail discovery include:` for "this kind of email should be a task", `Gmail discovery:` for "never propose this", `Label:` for a label rule, none for how the review should behave. Show `Here's how I'll remember it:` and the rule in quotes, then `① Save it` and `② Let me reword it`. On ②, ask `How should I put it?` and show the rule again the same way. A vague answer (no concrete who, what or action) gets the nudge from `remember:` below instead of a rule. On save, reply `Saved 📌 You'll see it in action tomorrow.`
      - After ② or ③ is finished, ask `Anything else?` with `① That's it` and `② One more thing` (② shows the three options again, without the opening lines). ① or any other answer goes on to the wrap-up message.
-     - **Quick reviews** skip the question. Instead the wrap-up message gets the line `💡 Spot something I missed? Type "missed: <sender>" or "remember: <your tip>" anytime and I'll learn it.` just above its last line.
+     - The single-card review (`todo-card`) does not ask it. Stopping early does not ask it either: a stopped review goes straight to the wrap-up message.
      - Skipping is always fine: typing `skip`, `done` or nothing relevant goes straight to the wrap-up message.
 - **If the user states a preference directly** during the review ("don't do X", "always do Y"), save it right away.
 - **`remember: <rule>`, typed at any prompt** (on any card, question or check-in): the user is teaching a rule, so do not ask first. Add it to the write queue as a learning to append to the learnings file, saved in the wrap-up flush (also when the user stops early), so the card in progress is not delayed. Reply with one short line (`Got it, I'll remember that.`), then show the card or question the user was on again, unchanged, with its menu and prompt line last. Do not count it as an answer to that card.
