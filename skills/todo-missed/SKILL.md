@@ -21,12 +21,12 @@ Convert the thread ID to hex if needed. Look it up in this order and stop at the
 3. No row: say it was not logged, and name the likeliest reason from the thread itself: it sits in Promotions, Social or Forums (those are never read), it is older than the 21-day log, or it did not match any of discovery's rules (for example: own message last, FYI with no question, automated).
 
 ## Step 3: Explain and suggest a rule (one reply)
-Show the email in one line, `Found it: <sender> · "<subject>" · <Mon D>`, then why it was skipped in plain words with a fitting emoji (for example `I skipped it because it looked like an automated notice 🤖`). Then write the rule that would have caught it, in one plain sentence based on the email itself (its sender, a word that marks it, its kind), never a guess about the user's life: `Here's how I'd catch it next time:` and the rule in quotes (for example `"Emails that say faktura are bills to pay"`). Options, one per line: `① Save this rule`, `② Save it and add the task now`, `③ Let me reword it`, `④ Just log it, no rule`.
-- ① saves the rule (Step 5) and logs the miss (Step 4).
-- ② does the same and creates the card as `todo-discovery` STEP 3 does (title rules, proposal block with `Confidence: normal`, metadata block, a row in the **Proposals** tab with category `missed`); never touch other lists.
-- ③ asks `How should I put it?`, then shows the reworded rule the same way with `① Save it` and `② Let me reword it`.
-- ④ only logs the miss (Step 4).
-- If the user types words instead of a number, treat them as their own wording of why it mattered or of the rule: reword it into a clear rule and show it with `① Save it` and `② Let me reword it`.
+Show the email in one line, `Found it: <sender> · "<subject>" · <Mon D>`, then why it was skipped in plain words with a fitting emoji (for example `I skipped it because it looked like an automated notice 🤖`). Then write the rule that would have caught it, in one plain sentence based on the email itself (its sender, a word that marks it, its kind), never a guess about the user's life: `Here's how I'd catch it next time:` and the rule in quotes (for example `"Emails that say faktura are bills to pay"`). Options, one per line: `1. Save this rule`, `2. Save it and add the task now`, `3. Let me reword it`, `4. Just log it, no rule`.
+- Option 1 saves the rule (Step 5) and logs the miss (Step 4).
+- Option 2 does the same and creates the card as `todo-discovery` STEP 3 does (title rules, proposal block with `Confidence: normal`, metadata block, a row in the **Proposals** tab with category `missed`); never touch other lists.
+- Option 3 asks `How should I put it?`, then shows the reworded rule the same way with `1. Save it` and `2. Let me reword it`.
+- Option 4 only logs the miss (Step 4).
+- If the user types words instead of a number, treat them as their own wording of why it mattered or of the rule: reword it into a clear rule and show it with `1. Save it` and `2. Let me reword it`.
 After a save, reply `Got it 🧠 I'll catch emails like that from now on.`
 
 ## Step 4: Save the miss
@@ -34,7 +34,7 @@ Read the learnings file, then memory_append one line (`- [stated] Discovery miss
 
 ## Step 5: Save the rule
 Only when the user chose to save it in Step 3: memory_append `- [stated] Gmail discovery include: <the rule>` (in review mode, queue it). Discovery's Search plan picks the rule's words and senders up on its next run. Never write a rule the user did not confirm.
-**Repeats:** when the user chose ④, still count the `Discovery miss:` lines (including the new one) with the same reason code, sender address or arrival type; when 3 or more share one, offer that pattern as a rule once (`You've flagged 3 like this. Want a rule? "<rule>"` with `① Save it` and `② Skip`).
+**Repeats:** when the user chose option 4, still count the `Discovery miss:` lines (including the new one) with the same reason code, sender address or arrival type; when 3 or more share one, offer that pattern as a rule once (`You've flagged 3 like this. Want a rule? "<rule>"` with `1. Save it` and `2. Skip`).
 
 ## Final reply (chat mode only)
 One or two lines: what was logged, whether a card was added, and whether a rule was saved.
