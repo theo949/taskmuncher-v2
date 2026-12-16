@@ -11,10 +11,10 @@ Task Muncher adds a one-line footer to every email it drafts for the user. By de
 1. Read the memory file "Life Automation settings" (path: /areas/life-automation.md). If it does not exist, say in one line that Task Muncher is not set up yet and that typing `/todo` starts setup, then stop. Find the line starting `Email footer:` (no such line means the default footer is in use).
 2. Send ONE message with the current footer and the menu, nothing else:
    - The current state: `Your emails currently end with: <the footer text>` for the default or a custom footer, or `Your emails currently have no footer.`
-   - A blank line, then the menu, one option per line, with the circled digits ① ② ③:
-     `① Keep the default footer`
-     `② Use my own footer text`
-     `③ Remove the footer`
+   - A blank line, then the menu, one option per line, as a plain numbered list:
+     `1. Keep the default footer`
+     `2. Use my own footer text`
+     `3. Remove the footer`
    - A blank line and the last line `Your pick, 1 to 3?`
 3. Act on the answer:
    - **1:** write the line `Email footer: default` (replacing any other `Email footer:` line). Confirm in one line.
